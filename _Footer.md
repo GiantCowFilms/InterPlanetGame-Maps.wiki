@@ -1,0 +1,2 @@
+* [Map Standard](https://github.com/GiantCowFilms/InterPlanetGame-Maps/blob/master/MapStandard.md)
+* [Possible Changes to Standard](https://github.com/GiantCowFilms/InterPlanetGame-Maps/tree/master/ProposedChanges)
