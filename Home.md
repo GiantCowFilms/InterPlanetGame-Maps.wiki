@@ -15,8 +15,8 @@ You're map will be rejected if it doesn't follow the standard
 * or Build it some other way
 
 ## Step 5: Place it!
-Once it is finished, save it in: /Completed/v[standard version, eg. 0.3]/name.json
-If you used the maker file, save the .blend in Completed/v[standard version, eg. 0.3]/Blends/name.blend
+Once it is finished, save it in: `/Completed/v[standard version, eg. 0.3]/name.json`
+If you used the maker file, save the .blend in `Completed/v[standard version, eg. 0.3]/Blends/name.blend`
 
 ## Step 6: Review and push.
 
