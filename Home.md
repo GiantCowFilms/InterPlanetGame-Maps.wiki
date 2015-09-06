@@ -12,7 +12,11 @@ That doesn't involve a big planet in the center, a big planet for each player or
 You're map will be rejected if it doesn't follow the standard
 ## Step 4: Begin work
 * Build it in blender using the Maker.blend file provieded in the repo
-* Build it some other way
+* or Build it some other way
+
+## Step 5:
+Once it is finished, save it in: /Completed/v[standard version, eg. 0.3]/name.json
+If you used the maker file, save the .blend in Completed/v[standard version, eg. 0.3]/Blends/name.blend
 
 ## Step 6: Review and push.
 
